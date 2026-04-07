@@ -1,0 +1,5 @@
+{
+  "name": "Voice Weaver",
+  "description": "An application to convert text into high-quality speech using a selection of realistic voices, powered by Google's Gemini API.",
+  "requestFramePermissions": []
+}
